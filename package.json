@@ -21,9 +21,9 @@
   },
   "samples": [
     {
-      "displayName": "Sample Scene",
+      "displayName": "Sample",
       "description": "Programmatic sample scene & palette generator with 3D props, 2D sprites, and Tilemap tiles.",
-      "path": "Samples~/SampleScene"
+      "path": "Samples~/Sample"
     }
   ]
 }
