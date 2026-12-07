@@ -1,0 +1,124 @@
+.ldk-root {
+    flex-grow: 1;
+    padding: 8px;
+}
+
+.ldk-toolbar {
+    flex-direction: row;
+    align-items: center;
+    padding: 6px 8px;
+    margin-bottom: 8px;
+    background-color: rgba(0, 0, 0, 0.18);
+    border-radius: 6px;
+    border-width: 1px;
+    border-color: rgba(255, 255, 255, 0.08);
+}
+
+.ldk-toolbar-title {
+    font-size: 14px;
+    -unity-font-style: bold;
+    margin-right: 10px;
+}
+
+.ldk-main-split {
+    flex-direction: row;
+    flex-grow: 1;
+}
+
+.ldk-left-pane {
+    flex-grow: 2;
+    min-width: 300px;
+    margin-right: 8px;
+}
+
+.ldk-right-pane {
+    width: 280px;
+    min-width: 250px;
+    background-color: rgba(0, 0, 0, 0.15);
+    border-radius: 6px;
+    border-width: 1px;
+    border-color: rgba(255, 255, 255, 0.08);
+    padding: 8px;
+}
+
+.ldk-filter-row {
+    flex-direction: row;
+    align-items: center;
+    margin-bottom: 6px;
+}
+
+.ldk-dropzone {
+    padding: 8px;
+    margin-bottom: 8px;
+    border-width: 1px;
+    border-color: rgba(100, 180, 255, 0.45);
+    border-radius: 6px;
+    background-color: rgba(60, 130, 220, 0.08);
+    -unity-text-align: middle-center;
+}
+
+.ldk-grid {
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-items: flex-start;
+}
+
+.ldk-card {
+    width: 96px;
+    height: 118px;
+    margin: 4px;
+    padding: 5px;
+    border-radius: 6px;
+    border-width: 1px;
+    border-color: rgba(255, 255, 255, 0.1);
+    background-color: rgba(255, 255, 255, 0.04);
+    align-items: center;
+}
+
+.ldk-card:hover {
+    background-color: rgba(255, 255, 255, 0.09);
+}
+
+.ldk-card-selected {
+    border-color: rgb(80, 175, 255);
+    border-width: 2px;
+    background-color: rgba(80, 175, 255, 0.16);
+}
+
+.ldk-card-thumb {
+    width: 68px;
+    height: 68px;
+    margin-bottom: 4px;
+    border-radius: 4px;
+    background-color: rgba(0, 0, 0, 0.25);
+}
+
+.ldk-card-title {
+    font-size: 11px;
+    width: 84px;
+    -unity-text-align: middle-center;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.ldk-card-badge {
+    font-size: 9px;
+    opacity: 0.75;
+}
+
+.ldk-section-header {
+    font-size: 12px;
+    -unity-font-style: bold;
+    margin-top: 8px;
+    margin-bottom: 4px;
+    padding-bottom: 2px;
+    border-bottom-width: 1px;
+    border-bottom-color: rgba(255, 255, 255, 0.1);
+}
+
+.ldk-status {
+    margin-top: 6px;
+    font-size: 11px;
+    opacity: 0.8;
+}

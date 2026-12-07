@@ -1,0 +1,29 @@
+{
+  "name": "com.haruchanz64.level-design-kit",
+  "version": "1.0.0",
+  "displayName": "LevelDesignKit",
+  "description": "Editor-only 2D & 3D level design placement suite with a UI Toolkit asset/prefab/tile palette, SceneView overlay & EditorTool, grid/surface snapping, scatter/line/rect brushes, and Tilemap painting.",
+  "unity": "6000.0",
+  "license": "MIT",
+  "keywords": [
+    "level-design",
+    "world-building",
+    "tilemap",
+    "prefab-brush",
+    "snapping",
+    "scatter",
+    "editor-tools",
+    "ui-toolkit"
+  ],
+  "author": {
+    "name": "haruchanz64",
+    "url": "https://haruchanz64.github.io"
+  },
+  "samples": [
+    {
+      "displayName": "Sample Scene",
+      "description": "Programmatic sample scene & palette generator with 3D props, 2D sprites, and Tilemap tiles.",
+      "path": "Samples~/SampleScene"
+    }
+  ]
+}
